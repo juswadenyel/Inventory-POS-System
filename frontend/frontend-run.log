@@ -1,0 +1,12 @@
+
+> dev
+> vite --host 127.0.0.1
+
+
+  VITE v6.4.3  ready in 571 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+7:22:06 PM [vite] Pre-transform error: Failed to load url /src/main.jsx (resolved id: Z:/L23Y19W17/Dingding/Springboot/inventorypos/frontend/src/main.jsx). Does the file exist?
+7:33:21 PM [vite] Pre-transform error: Failed to load url /src/main.jsx (resolved id: Z:/L23Y19W17/Dingding/Springboot/inventorypos/frontend/src/main.jsx). Does the file exist?
+7:35:07 PM [vite] Pre-transform error: Failed to load url /src/main.jsx (resolved id: Z:/L23Y19W17/Dingding/Springboot/inventorypos/frontend/src/main.jsx). Does the file exist?
